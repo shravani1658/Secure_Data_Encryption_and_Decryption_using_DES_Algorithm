@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>DES Encryption & Decryption</title>
+    <link rel="stylesheet" href="style.css">
+
+    <!-- CryptoJS DES Library -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/crypto-js/4.1.1/crypto-js.min.js"></script>
+</head>
+<body>
+
+<div class="container">
+
+    <!-- HEADER SECTION (LIKE DES3) -->
+    <div class="header">
+        <img src="https://engg.yes.edu.in/images/yspm-social.jpg" alt="YSPM Logo" class="logo">
+        <div class="college-text">
+            <h2>Yashoda Technical Campus, Satara</h2>
+            <h3>Faculty of Engineering</h3>
+            <h4>Department of AI & DS</h4>
+        </div>
+    </div>
+
+    <hr>
+
+    <h1>Secure Data Encryption & Decryption System</h1>
+    <h3>Using DES Algorithm</h3>
+
+    <!-- TEXT INPUT -->
+    <label>Enter Plain Text / Cipher Text:</label>
+    <textarea id="inputText" placeholder="Enter text here..."></textarea>
+
+    <!-- FILE INPUT -->
+    <label>Select File:</label>
+    <input type="file" id="fileInput">
+
+    <!-- SECRET KEY -->
+    <label>Enter Secret Key:</label>
+    <input type="password" id="key" placeholder="Enter secret key">
+
+    <!-- ACTION BUTTONS -->
+    <div class="buttons">
+        <button onclick="encryptText()">Encrypt Text</button>
+        <button onclick="decryptText()">Decrypt Text</button>
+        <button onclick="encryptFile()">Encrypt File</button>
+        <button onclick="decryptFile()">Decrypt File</button>
+    </div>
+
+    <!-- OUTPUT -->
+    <label>Output:</label>
+    <textarea id="outputText" readonly></textarea>
+
+    <!-- COPY & DOWNLOAD (LIKE DES3) -->
+    <div class="buttons">
+    <button class="secondary-btn" onclick="copyOutput()">Copy</button>
+    <button class="secondary-btn" onclick="downloadOutput()">Download</button>
+    <button class="secondary-btn" onclick="resetOutput()">Reset</button>
+</div>
+    
+
+    <!-- FILE DOWNLOAD -->
+    <a id="downloadLink" style="display:none;"></a>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
